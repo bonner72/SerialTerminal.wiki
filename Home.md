@@ -1,1 +1,1 @@
-# Get started with Serial Terminal!# 
+# Get started with Serial Terminal!
