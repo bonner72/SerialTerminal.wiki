@@ -1,1 +1,1 @@
-Welcome to the SerialTerminal wiki!
+# Get started with Serial Terminal!# 
